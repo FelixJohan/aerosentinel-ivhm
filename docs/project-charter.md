@@ -102,7 +102,7 @@ Each phase must produce documented engineering evidence.
 
 ## 7. Success Criteria
 
-The demonstrator should eventually demonstrate:
+I should eventually demonstrate:
 
 - Reliable acquisition of selected subsystem signals.
 - Documented communication interfaces.
@@ -135,7 +135,7 @@ These risks will be reviewed throughout development.
 
 ## 10. Project Governance
 
-The project owner is responsible for maintaining the charter, engineering documentation, requirements and revision history.
+I shall be responsible for maintaining the charter, engineering documentation, requirements and revision history.
 
 Significant changes to project objectives, scope or architecture must be documented.
 
