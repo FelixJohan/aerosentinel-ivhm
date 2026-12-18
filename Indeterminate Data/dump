@@ -1,0 +1,8 @@
+# For each technical topic, maintain a consistent documentation format:
+## Section	What to document
+Objective |	What are we trying to understand?
+Theory |	How does the technology work?
+Architecture |	Relevant processor or hardware details
+Engineering relevance |	Why does this matter to AEROSENTINEL?
+Practical validation |	How will we verify our understanding?
+References |	Manuals, datasheets and technical papers
